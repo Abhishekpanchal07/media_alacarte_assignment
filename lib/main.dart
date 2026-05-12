@@ -2,6 +2,7 @@ import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:media_alacarte_assignment/app_theme/app_theme.dart';
 import 'package:media_alacarte_assignment/core/constants/global_key_constants.dart';
+import 'package:media_alacarte_assignment/core/constants/provider_constants.dart';
 import 'package:media_alacarte_assignment/core/constants/string_constants.dart';
 import 'package:media_alacarte_assignment/core/di/di_setup.dart';
 import 'package:media_alacarte_assignment/routes/app_route.dart';
@@ -23,7 +24,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
-      providers: [],
+      providers: providers,
       child: MaterialApp.router(
         debugShowCheckedModeBanner: false,
         scaffoldMessengerKey: scaffoldMessengerKey,

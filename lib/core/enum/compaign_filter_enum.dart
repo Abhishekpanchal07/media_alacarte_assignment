@@ -1,0 +1,1 @@
+enum CampaignFilter { all, active, paused }

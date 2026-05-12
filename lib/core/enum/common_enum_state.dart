@@ -1,0 +1,1 @@
+enum CommonStateType { loading, empty, error }
