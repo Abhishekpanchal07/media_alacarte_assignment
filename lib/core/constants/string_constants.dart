@@ -19,4 +19,7 @@ class StringConstants {
   static const String startDate = 'Start date';
   static const String audience = 'Audience';
    static const String allUsers = 'All Users,KSA';
+   static const String budgetRecommendation = 'Budget Recommendation';
+   static const String viewDetails = 'View Details';
+   static const String ctrPredictedTo = 'CTR is predicted to';
 }

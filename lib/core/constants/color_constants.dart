@@ -49,4 +49,33 @@ class ColorConstants {
   static const endedStatusColor = Color(0xFFE04D4D);
   static const endedStatusBackgroundColor = Color(0xFF3A1F24);
   static const mediumGrayColor = Color(0xFF44444F);
+
+  /// CHART COLORS
+  static const chartCardBackgroundColor = Color(0xFF111118);
+  static const chartLineColor = Color(0xFF00D1FF);
+  static const chartTooltipColor = Color(0xFF1B1B25);
+  static const chartCardBorderColor = Color(0x0DFFFFFF);
+  static const chartAxisBorderColor = Color(0x33FFFFFF);
+  static const forecastConfidenceAreaColor = Color(0x1F00D1FF);
+  static const historicalAreaColor = Color(0x2E00D1FF);
+
+  /// SHIMMER COLORS
+  static const shimmerBaseColor = Color(0x0AFFFFFF);
+  static const shimmerHighlightColor = Color(0x14FFFFFF);
+  static const shimmerGridLineColor = Color(0x0FFFFFFF);
+  static const shimmerForecastDividerColor = Color(0x2EFFFFFF);
+
+  /// CHART SHIMMER COLORS
+  static const shimmerHistoryAreaTopColor = Color(0x14FFFFFF);
+  static const shimmerHistoryLineColor = Color(0x1FFFFFFF);
+  static const shimmerForecastAreaColor = Color(0x0DFFFFFF);
+  static const shimmerForecastLineColor = Color(0x2EFFFFFF);
+ 
+
+/// BUDGET RECOMMENDATION CARD COLORS
+static const budgetCardBackgroundColor = Color(0xFF14141C);
+static const budgetCardBorderColor = Color(0xFF1F1F2B);
+
+static const budgetButtonBackgroundColor = Color(0x1400E676);
+static const budgetDescriptionTextColor = Color(0xFFB6B6C4);
 }

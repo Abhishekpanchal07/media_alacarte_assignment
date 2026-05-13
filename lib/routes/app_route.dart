@@ -5,6 +5,7 @@ import 'package:media_alacarte_assignment/routes/route_cancellation_observer.dar
 import 'package:media_alacarte_assignment/routes/route_constants.dart';
 import 'package:media_alacarte_assignment/views/compaign_detail/compaign_detail_screen.dart';
 import 'package:media_alacarte_assignment/views/home_screen/home_screen.dart';
+import 'package:media_alacarte_assignment/views/spend_summary/spend_summary.dart';
 
 class AppRoute {
   static final GoRouter router = GoRouter(
@@ -26,6 +27,11 @@ class AppRoute {
             final data = state.extra as Map<String, dynamic>?;
             return CompaignDetailScreen(compaign: data?[ParameterKeyConstants.campaignDetail]);
           },
+        ),
+        GoRoute(
+          path: RouteConstants.spendSummary,
+          name: RouteConstants.spendSummary,
+          builder: (context, state) => const SpendSummary(),
         ),
     ],
   );

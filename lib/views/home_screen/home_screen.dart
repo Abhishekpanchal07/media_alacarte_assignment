@@ -3,6 +3,7 @@ import 'package:media_alacarte_assignment/core/extension/build_context_ext_.dart
 import 'package:media_alacarte_assignment/core/viewmodel/campaign_viewmodel.dart';
 import 'package:media_alacarte_assignment/views/common_helper/responsive_text.dart';
 import 'package:media_alacarte_assignment/views/compaign_screen/compaign_screen.dart';
+import 'package:media_alacarte_assignment/views/spend_summary/spend_summary.dart';
 import 'package:provider/provider.dart';
 
 import 'package:media_alacarte_assignment/core/constants/color_constants.dart';
@@ -24,12 +25,7 @@ class HomeScreen extends StatefulWidget {
   static const List<Widget> screens = [
     CampaignsScreen(),
 
-    Center(
-      child: Text(
-        "Spend Summary Screen",
-        style: TextStyle(color: ColorConstants.whiteColor),
-      ),
-    ),
+    SpendSummary(),
 
     Center(
       child: Text(
